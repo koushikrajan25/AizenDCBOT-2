@@ -1,0 +1,22 @@
+{
+  "name": "discord-bot",
+  "version": "1.0.0",
+  "description": "Feature-rich Discord bot with slash commands, auto-messages, and DM triggers",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "@databases/sqlite": "^4.0.2",
+    "better-sqlite3": "^9.4.3",
+    "discord.js": "^14.26.3",
+    "dotenv": "^16.6.1",
+    "knex": "^3.2.9",
+    "lowdb": "^3.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
